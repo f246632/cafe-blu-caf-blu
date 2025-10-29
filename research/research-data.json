@@ -1,0 +1,145 @@
+{
+  "cafe_name": "Café Blu / groove Café",
+  "location": {
+    "address": "Neuköllnische Allee 6-8, 12057 Berlin, Deutschland",
+    "district": "Neukölln",
+    "building": "Musik-Fabrik Berlin (MusikFabrik.Berlin)",
+    "floor": "Ground floor (Erdgeschoss)",
+    "google_place_id": "ChIJT80QZU9PqEcRDJFVIzTrwYQ"
+  },
+  "contact_information": {
+    "phone": "0163 441 74 86",
+    "email": "Info@Musikfabrik.Berlin",
+    "contact_person": "Klaus Staffa",
+    "instagram": "@cafe.blu.berlin",
+    "website": "https://musikfabrik.berlin/",
+    "cafe_page": "https://musikfabrik.berlin/Projekte-in-der-Musikfabrik/groove-Cafe-in-der-Musikfabrik.html"
+  },
+  "operating_hours": {
+    "regular": "Monday to Thursday: 17:00 - 23:00 (5 PM - 11 PM)",
+    "weekend": "Available on request",
+    "note": "Hours may vary - recommend calling to confirm current schedule"
+  },
+  "google_rating": "Not available in search results",
+  "total_reviews": "Not available - limited online review presence",
+  "reviews": [
+    {
+      "note": "No verified customer reviews found on major platforms (Google, TripAdvisor, Yelp)",
+      "reason": "Café appears to be part of a music venue with limited standalone review presence"
+    }
+  ],
+  "cuisine_type": "Plant-based / Vegan comfort food",
+  "menu_highlights": [
+    "Bagels",
+    "Cakes",
+    "Soups",
+    "Plant-based dishes",
+    "Vegan comfort food"
+  ],
+  "specialties": [
+    "Plant-based comfort food",
+    "Vegan bagels",
+    "Homemade cakes",
+    "Soups"
+  ],
+  "price_range": "€€ (estimated, no specific pricing available)",
+  "features": [
+    "South-facing terrace",
+    "Located in music/cultural venue",
+    "Self-service option available",
+    "Catering services for events",
+    "Fully equipped kitchen",
+    "Connected to concert hall"
+  ],
+  "atmosphere": {
+    "description": "Creative and cultural café within a music and rhythm center. The café is part of Musik-Fabrik Berlin, a building dedicated to music, drums, dance, and movement. Features a south terrace and serves as a gathering space for artists and music enthusiasts.",
+    "setting": "Ground floor of music venue with terrace",
+    "vibe": "Artistic, creative, community-oriented"
+  },
+  "unique_selling_points": [
+    "Only café within Musik-Fabrik Berlin - a dedicated music and rhythm center",
+    "Plant-based/vegan menu focus",
+    "South-facing terrace for outdoor dining",
+    "Connected to live music venue and rehearsal spaces",
+    "Cultural hub for musicians and artists",
+    "Sustainable low-energy building (built on bunker foundation)",
+    "Event catering services available"
+  ],
+  "accessibility": {
+    "by_car": "Autobahn exit Grenzallee",
+    "by_s_bahn": [
+      "S-Bhf Sonnenallee (S41, S42) - 10 minutes walk",
+      "S-Bhf Kölnische Heide (S45, S46, S47) - 11 minutes walk"
+    ],
+    "by_bus": [
+      "Bus 246",
+      "Bus 377"
+    ]
+  },
+  "parent_venue": {
+    "name": "Musik-Fabrik Berlin (MusikFabrik.Berlin)",
+    "established": "March 2, 2019",
+    "description": "A whole house for music, rhythm, drums, and dance",
+    "building_features": "4 floors, approximately 1200 square meters each, low-energy construction built on bunker",
+    "projects": [
+      "Trommelzentrum groove",
+      "Samba Etage",
+      "Bandsupport.berlin",
+      "iki-iki Taiko",
+      "thePlanetDrum",
+      "Band rehearsal spaces",
+      "Concert hall (100 sqm with sound/lighting system)",
+      "groove Café"
+    ]
+  },
+  "additional_services": {
+    "catering": "Available for events",
+    "venue_rental": "Concert hall and café space available for events",
+    "self_service": "Available when staff service not operating",
+    "event_hosting": "Can accommodate cultural and musical events"
+  },
+  "online_presence": {
+    "instagram_handle": "@cafe.blu.berlin",
+    "instagram_url": "https://www.instagram.com/cafe.blu.berlin/",
+    "facebook": "Not found",
+    "tripadvisor": "Not listed",
+    "yelp": "Not listed",
+    "google_maps": "Listed (Place ID: ChIJT80QZU9PqEcRDJFVIzTrwYQ)",
+    "note": "Limited review presence on major platforms; primary presence through Instagram and Musik-Fabrik website"
+  },
+  "dietary_options": [
+    "100% Plant-based",
+    "Vegan",
+    "Vegetarian (by default)"
+  ],
+  "amenities_uncertain": {
+    "wifi": "Unknown - not mentioned in available sources",
+    "outdoor_seating": "Yes - south terrace confirmed",
+    "pet_friendly": "Unknown - not mentioned in available sources",
+    "wheelchair_accessible": "Unknown - not mentioned in available sources"
+  },
+  "research_notes": {
+    "findings": "Café Blu appears to be the same as 'groove Café' at Musik-Fabrik Berlin. The Instagram account @cafe.blu.berlin promotes plant-based comfort food, while the Musik-Fabrik website refers to the same café as 'groove Café'. Limited standalone review presence suggests the café primarily serves the music venue community.",
+    "data_limitations": [
+      "No Google ratings or reviews found",
+      "Limited menu details available online",
+      "No pricing information available",
+      "Some amenity information (WiFi, accessibility) not confirmed",
+      "Hours may be outdated due to COVID-19 closures mentioned on website"
+    ],
+    "verification_recommended": [
+      "Call to confirm current operating hours",
+      "Verify menu items and prices",
+      "Check WiFi and other amenities availability",
+      "Confirm if reservation is needed",
+      "Ask about current COVID-19 policies"
+    ]
+  },
+  "research_date": "2025-10-25",
+  "sources": [
+    "https://musikfabrik.berlin/",
+    "https://musikfabrik.berlin/Projekte-in-der-Musikfabrik/groove-Cafe-in-der-Musikfabrik.html",
+    "https://www.instagram.com/cafe.blu.berlin/",
+    "Various web searches (Google, TripAdvisor, Yelp, etc.)"
+  ]
+}
